@@ -13,7 +13,6 @@ Ok, the nerd reference has been done, now let's write some simple scripts just t
 # Table of contents
 1. [Introduction](#introduction)
 2. [Scripts](#scripts)
-   - [4-NLP-tutorial](#4)
    - [3-TitanicDataScienceSolution](#3)
    - [2-TF-DF](#2)
    - [1-Tutorial](#1)
@@ -24,8 +23,6 @@ Script in this folder use the following dataset:
 https://www.kaggle.com/competitions/titanic
 
 # Scripts <a name="scripts"></a>
-## 4-NLP-tutorial.py: [Knowledge Graph & NLP Tutorial](https://www.kaggle.com/code/pavansanagapati/knowledge-graph-nlp-tutorial-bert-spacy-nltk)
-TBD <a name="4"></a>
 
 ## 3-TitanicDataScienceSolution.py: [Titanic Data Science Solutions](https://www.kaggle.com/code/startupsci/titanic-data-science-solutions/notebook) <a name="3"></a>
 
